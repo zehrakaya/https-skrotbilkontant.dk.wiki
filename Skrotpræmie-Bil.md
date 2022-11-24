@@ -1,0 +1,1 @@
+Højeste Skrotpræmie Bil - Skrotning af bil- Skrotbiler - Skrotbil Kontant  [Skrotpræmie bil, skrotning af bil](https://skrotbilkontant.dk) Hos skrotbilkontant garanterer vi de bedste skrotpriser, skrotbiler, skrotpræmier og service ved afhentning af din skrotbil
